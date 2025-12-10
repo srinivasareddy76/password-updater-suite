@@ -1,0 +1,20 @@
+
+{
+  "database_password": "new_secure_db_password_2024",
+  "application_password": "new_secure_app_password_2024",
+  "isva_password": "new_secure_isva_password_2024",
+  "files": [
+    "t1.json",
+    "t3.json",
+    "t5.json"
+  ],
+  "encoding_options": {
+    "encode_and_zip": false,
+    "output_dir": null,
+    "zip_filename": null,
+    "keep_txt_files": false,
+    "encode_only": false
+  },
+  "description": "Configuration file for password updater script with base64 encoding and zipping support",
+  "last_password_change": "2024-12-10"
+}

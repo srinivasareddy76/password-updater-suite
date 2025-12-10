@@ -1,0 +1,21 @@
+{
+  "database": {
+    "host": "t1-db-server.example.com",
+    "port": 5432,
+    "username": "dbuser",
+    "dbpwd": "secure_db_password_2024",
+    "database_name": "t1_production"
+  },
+  "application": {
+    "baseUrl": "https://t1-app.example.com",
+    "applicationPassword": "secure_app_password_2024",
+    "timeout": 30000
+  },
+  "isva": {
+    "endpoint": "https://t1-isva.example.com",
+    "IsvaPassword": "secure_isva_password_2024",
+    "version": "1.0"
+  },
+  "environment": "t1",
+  "lastUpdated": "2025-12-10T21:44:38.379552Z"
+}
